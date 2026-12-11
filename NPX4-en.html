@@ -235,18 +235,21 @@ display: none;
 
 </head>
 <body class="bg-blue-50 min-h-screen p-4">
-  <button class="back-button"  onclick="location.href='index.html'">
+<div class="toolbar"> 
+    <button class="back-button"  onclick="location.href='index.html'">
    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
  </button>
+</div>
+  <h1 class="text-2xl text-purple-600">Numpplecho mini</h1>
+    
 <div class="max-w-7xl mx-auto">
   <div class="bg-white rounded-lg shadow-lg p-4">
 
 <!-- Header -->
 
 <div class="text-center mb-6">
-  <h1 class="text-2xl text-purple-600 mb-2">Numpplecho mini</h1>
   <p class="text-gray-600">Create the smallest expression result! (Lower total score after <span id="maxRoundsDisplay">10</span> rounds wins)</p>
   <p class="text-[clamp(1rem, 3vw, 1.3rem)] text-gray-500">Suitable for students in Grade 2 | 📋 Must use all cards | ➕➖ Only addition and subtraction | 🚫 Negative results count as 0</p>
   <div id="currentTurnDisplay" class="text-lg font-bold mt-2 text-blue-600">
